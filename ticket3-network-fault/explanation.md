@@ -1,0 +1,2 @@
+# Explanation for Madina
+Both new computers had lost a small piece of their network settings: one had stopped asking the office router for its address, and the other was told to look names up in a directory that does not exist, so websites and the shared folder would not open even though the connection itself was fine. I put both settings back to "ask the office router" and checked that they stay that way after restarting each computer. The internet and the shared folder should now open normally — if it happens again, tell IT which computer it was and what time you noticed.
