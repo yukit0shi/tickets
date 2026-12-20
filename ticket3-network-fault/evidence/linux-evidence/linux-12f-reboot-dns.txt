@@ -1,0 +1,5 @@
+2a00:1450:4010:c09::8b google.com
+2a00:1450:4010:c09::64 google.com
+2a00:1450:4010:c09::66 google.com
+2a00:1450:4010:c09::71 google.com
+exit=0

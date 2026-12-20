@@ -1,0 +1,9 @@
+
+Pinging google.com [173.194.220.113] with 32 bytes of data:
+Reply from 173.194.220.113: bytes=32 time=130ms TTL=104
+Reply from 173.194.220.113: bytes=32 time=110ms TTL=104
+
+Ping statistics for 173.194.220.113:
+    Packets: Sent = 2, Received = 2, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 110ms, Maximum = 130ms, Average = 120ms

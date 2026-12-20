@@ -1,0 +1,4 @@
+total 12
+drwxr-xr-x   2 root root 4096 Oct 25 18:09 .
+drwxr-xr-x 110 root root 4096 Dec 13 18:21 ..
+-rw-------   1 root root  165 Dec 18 08:02 00-installer-config.yaml

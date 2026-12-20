@@ -1,0 +1,10 @@
+
+Configuration for interface "Ethernet"
+    DHCP enabled:                         No
+    IP Address:                           169.254.61.163
+    Subnet Prefix:                        169.254.0.0/16 (mask 255.255.0.0)
+    InterfaceMetric:                      25
+    Statically Configured DNS Servers:    None
+    Register with which suffix:           Primary only
+    Statically Configured WINS Servers:   None
+

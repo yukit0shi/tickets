@@ -1,0 +1,2 @@
+10.0.2.2 dev enp0s3 lladdr 08:00:27:c9:70:d4 STALE 
+10.0.2.1 dev enp0s3 lladdr 52:54:00:12:35:00 REACHABLE 
